@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/Ahmedhassen01/Ahmedhassen01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C9A7&center=true&width=435&lines=Hi%2C+I'm+Ahmed+Hassen+%F0%9F%91%8B;Senior+Software+Engineer;Web+Developer;Tech+Enthusiast+%26+Builder") />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C9A7&center=true&width=435&lines=Hi%2C+I'm+Ahmed+Hassen+%F0%9F%91%8B;Senior+Software+Engineer;Full-stack+Web+Developer;AI+Engineer;Tech+Enthusiast+%26+Builder") />
   </a>
 </p>
 
