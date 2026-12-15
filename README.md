@@ -1,7 +1,7 @@
 
 <p align="center">
   <a href="https://github.com/Ahmedhassen01">
-    <img src="https://github.com/user-attachments/assets/7786e4af-00b8-46b4-95b3-eda55c1f2f9b" alt="Ahmed Hassen" width="100" height="100" style="border-radius: 100%;" />
+    <img src="https://github.com/user-attachments/assets/eb4121f7-1aa0-4e6b-892d-64507796e38b" alt="Ahmed Hassen" width="100" height="100" style="border-radius: 100%;" />
   </a>
 </p>
 
